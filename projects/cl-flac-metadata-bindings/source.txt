@@ -1,0 +1,1 @@
+git https://forge.tedomum.net/koizel/cl-flac-metadata-bindings.git
