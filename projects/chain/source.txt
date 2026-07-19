@@ -1,1 +1,1 @@
-git https://gitlab.com/Aksej/chain.git
+git https://codeberg.org/aksej/chain.git
