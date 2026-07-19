@@ -1,1 +1,1 @@
-git https://gitlab.com/Aksej/cl-bus.git
+git https://codeberg.org/aksej/cl-bus.git
