@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/beast
+git https://github.com/sjl/beast.git

@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/cl-netpbm
+git https://github.com/sjl/cl-netpbm.git

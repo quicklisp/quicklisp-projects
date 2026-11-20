@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/bobbin
+git https://github.com/sjl/bobbin.git

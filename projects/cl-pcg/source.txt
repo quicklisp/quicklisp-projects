@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/cl-pcg
+git https://github.com/sjl/cl-pcg.git

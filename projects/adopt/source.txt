@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/adopt
+git https://github.com/sjl/adopt.git

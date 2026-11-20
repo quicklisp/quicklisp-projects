@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/cl-digraph/
+git https://github.com/sjl/cl-digraph.git

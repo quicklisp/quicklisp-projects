@@ -1,1 +1,1 @@
-mercurial https://hg.stevelosh.com/chancery
+git https://github.com/sjl/chancery.git
