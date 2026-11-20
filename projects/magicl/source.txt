@@ -1,1 +1,1 @@
-latest-github-tag https://github.com/rigetti/magicl.git
+latest-github-tag https://github.com/quil-lang/magicl.git
