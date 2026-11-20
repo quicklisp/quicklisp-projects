@@ -354,3 +354,4 @@ command-line-arguments system
 overlord system
 
 charje.asdf-cli system
+damn-fast-priority-queue priority-queue-benchmark
