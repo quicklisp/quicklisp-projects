@@ -1,1 +1,1 @@
-git https://gitlab.common-lisp.net/dcooper/zacl.git
+git https://github.com/genworks/zacl.git
