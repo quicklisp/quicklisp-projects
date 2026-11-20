@@ -1,1 +1,1 @@
-mercurial https://bitbucket.org/vityok/cl-ntriples
+git https://github.com/vityok/cl-ntriples.git

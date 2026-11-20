@@ -1,1 +1,1 @@
-git https://github.com/theZacAttacks/with-user-abort.git
+git https://github.com/compufox/with-user-abort.git

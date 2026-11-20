@@ -1,1 +1,1 @@
-git https://github.com/tarballs-are-good/cl-permutation.git
+git https://github.com/stylewarning/cl-permutation.git
