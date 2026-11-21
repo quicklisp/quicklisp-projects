@@ -1,1 +1,0 @@
-git https://codeberg.org/shinmera/cl-spidev.git
