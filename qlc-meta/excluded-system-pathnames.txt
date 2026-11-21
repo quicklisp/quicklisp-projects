@@ -53,3 +53,6 @@ ext/alexandria/
 ext/asdf-flv/
 ext/fiveam/
 ext/trivial-backtrace/
+
+# cl-pdfrune has duplicate .asd files at the root and in lisp/
+/lisp/cl-pdfrune
