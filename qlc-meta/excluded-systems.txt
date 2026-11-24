@@ -237,6 +237,7 @@ clsql clsql-db2
 clsql-helper clsql-helper-local-time
 clouchdb clouchdb-tests
 clml clml.data.r-datasets-package
+clml clml.data.r-datasets
 clim-pkg-doc clim-pkg-doc
 clfswm clfswm-client
 cl-xmpp cl-xmpp-test
