@@ -1,0 +1,1 @@
+git https://forge.tedomum.net/dimucolor/cl-taglib-bindings.git
