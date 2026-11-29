@@ -1,1 +1,1 @@
-git https://git.sr.ht/~hajovonta/ariadne
+git https://github.com/hajovonta/ariadne.git
