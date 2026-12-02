@@ -1,1 +1,1 @@
-git https://github.com/kchanqvq/fast-mpsc-queue.git
+git https://github.com/kparen/fast-mpsc-queue.git

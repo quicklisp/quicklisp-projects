@@ -1,1 +1,1 @@
-git https://github.com/kchanqvq/lp-hash-table.git
+git https://github.com/kparen/lp-hash-table.git
